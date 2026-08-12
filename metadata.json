@@ -1,0 +1,6 @@
+{
+  "name": "Aureus Luxury Smartphone Store",
+  "description": "A high-end luxury smartphone boutique featuring flagship devices, black & gold aesthetic, interactive phone comparisons, special offers, and instant WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
